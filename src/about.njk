@@ -1,0 +1,69 @@
+---
+layout: layouts/base.njk
+title: About
+description: About BAQW Studios and Brad, the independent developer behind it. The studio's development philosophy and its journey so far.
+permalink: /about/
+---
+{% from "components/macros.njk" import principlesList, sectionHead %}
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">About</p>
+    <h1>The studio and the developer behind it</h1>
+    <p class="lede">BAQW Studios is an independent game studio in the UK, run by one developer: Brad.</p>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="studio">
+  <div class="wrap split">
+    <div>{{ sectionHead("The studio", "BAQW Studios", "studio") }}</div>
+    <div class="prose">
+      <p>BAQW Studios is the name Brad's games are released under. It is an independent studio, and the games are made outside of a day job.</p>
+      <p>The studio publishes its current work on itch.io. Published games are listed on the <a href="/games/">Games page</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--band section--tight" aria-labelledby="developer">
+  <div class="wrap split">
+    <div>{{ sectionHead("The developer", "Brad", "developer") }}</div>
+    <div class="prose">
+      <p>Brad is an independent game developer from the UK. He is comfortable working with a variety of game engines.</p>
+      <p>His interest is in gameplay systems: rules that are simple on their own and interesting together, and that give the player real decisions to make. The aim is a game that is rewarding because of how it plays, where skill, strategy and experience drive progress rather than spending.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="philosophy">
+  <div class="wrap">
+    {{ sectionHead("Development philosophy", "How the games are made", "philosophy") }}
+    {{ principlesList(principles) }}
+  </div>
+</section>
+
+<section class="section section--band section--tight" aria-labelledby="journey">
+  <div class="wrap split">
+    <div>{{ sectionHead("Journey", "The story so far", "journey") }}</div>
+    <ol class="timeline">
+      <li>
+        <p class="timeline__date"><time datetime="2018-10">October 2018</time></p>
+        <h3><a href="/games/alien-defence/">Alien Defence</a></h3>
+        <p>An arcade space shooter released on Kongregate. An early game in the developer's history, and still playable.</p>
+      </li>
+      <li>
+        <p class="timeline__date"><time datetime="2026-05">May 2026</time></p>
+        <h3>Reclamation IDLE: first public build</h3>
+        <p>The first build of Reclamation IDLE goes live on itch.io.</p>
+      </li>
+      <li>
+        <p class="timeline__date"><time datetime="2026-06">June 2026</time></p>
+        <h3>Reclamation IDLE alpha</h3>
+        <p>An update gives the world an ending, and the Alpha 1.0 release follows.</p>
+      </li>
+      <li>
+        <p class="timeline__date"><time datetime="2026-10">October 2026</time></p>
+        <h3><a href="/games/reclamation-idle/">Reclamation IDLE 1.0</a></h3>
+        <p>Version 1.0, reworked using feedback from alpha players, with an Android version alongside browser and Windows.</p>
+      </li>
+    </ol>
+  </div>
+</section>

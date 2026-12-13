@@ -1,0 +1,20 @@
+---
+layout: layouts/base.njk
+title: Page not found
+description: This page does not exist on the BAQW Studios website.
+permalink: /404.html
+noindex: true
+eleventyExcludeFromCollections: true
+---
+{% from "components/macros.njk" import button %}
+<section class="page-head page-head--center">
+  <div class="wrap">
+    <p class="eyebrow">Error 404</p>
+    <h1>Page not found</h1>
+    <p class="lede">There is no page at this address. It may have moved, or the link may be wrong.</p>
+    <div class="actions">
+      {{ button("Go to the homepage", "/") }}
+      {{ button("See the games", "/games/", "ghost") }}
+    </div>
+  </div>
+</section>

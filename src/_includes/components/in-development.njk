@@ -1,0 +1,34 @@
+{#- Shown only when src/_data/inDevelopment.js has visible: true and a project. -#}
+{%- if inDevelopment.visible and inDevelopment.project %}
+{%- set project = inDevelopment.project %}
+<section class="section in-dev" aria-labelledby="in-dev-title">
+  <div class="wrap in-dev__inner">
+    <div class="in-dev__text">
+      <p class="eyebrow eyebrow--violet">Currently in development</p>
+      <h2 id="in-dev-title">{{ project.title }}</h2>
+      <p class="in-dev__status"><span class="tag tag--violet">Unreleased</span> <span>Stage: <strong>{{ project.stage }}</strong></span></p>
+      <p>{{ project.description }}</p>
+      {%- if project.latestUpdate %}
+      <div class="in-dev__update">
+        <h3>Latest update{% if project.latestUpdate.date %} <span>· <time datetime="{{ project.latestUpdate.date }}">{{ project.latestUpdate.date | readableDate }}</time></span>{% endif %}</h3>
+        <p>{{ project.latestUpdate.text }}</p>
+      </div>
+      {%- endif %}
+      <p class="in-dev__note">This project is not released. Details may change before it is.</p>
+    </div>
+    {%- if project.media and project.media.length %}
+    <div class="in-dev__media">
+      {%- for item in project.media %}
+      {%- if item.type == "video" %}
+      <video controls preload="none" playsinline{% if item.poster %} poster="{{ item.poster }}"{% endif %} aria-label="{{ item.label }}">
+        <source src="{{ item.src }}">
+      </video>
+      {%- else %}
+      <img src="{{ item.src }}" alt="{{ item.alt }}" sizes="(min-width: 60rem) 36rem, 100vw">
+      {%- endif %}
+      {%- endfor %}
+    </div>
+    {%- endif %}
+  </div>
+</section>
+{%- endif %}
