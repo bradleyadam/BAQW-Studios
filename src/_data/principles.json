@@ -1,0 +1,9 @@
+[
+  { "title": "Player-first game design", "text": "Design decisions start from what makes the game better to play." },
+  { "title": "Enjoyable and rewarding gameplay", "text": "A game should be worth playing on its own merits and should respect the time put into it." },
+  { "title": "Research-driven development", "text": "Decisions come from study, prototypes and player feedback rather than guesswork." },
+  { "title": "Performance and optimisation", "text": "Games should run well on modest hardware, not only on new machines." },
+  { "title": "Fair monetisation", "text": "No predatory practices and no pay-to-win. Progress comes from playing." },
+  { "title": "Player freedom", "text": "Players decide how they play: their pace, their settings, their approach." },
+  { "title": "Meaningful gameplay systems", "text": "Each system should give the player a real decision to make." }
+]

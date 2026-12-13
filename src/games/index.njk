@@ -1,0 +1,23 @@
+---
+layout: layouts/base.njk
+title: Games
+description: Games published by BAQW Studios that you can play now, including Reclamation IDLE on itch.io and Alien Defence on Kongregate.
+permalink: /games/
+---
+{% from "components/macros.njk" import gameCard %}
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Games</p>
+    <h1>Published games</h1>
+    <p class="lede">Every game here is released and playable now.</p>
+  </div>
+</section>
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="game-list">
+      {%- for game in games | published %}
+      {{ gameCard(game, 2) }}
+      {%- endfor %}
+    </div>
+  </div>
+</section>
