@@ -3,6 +3,9 @@ name: Build and deploy
 on:
   push:
     branches: [main]
+  # Pull requests run the install and build only, so a broken build is caught
+  # before it reaches main. Nothing is deployed from a pull request.
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -18,8 +21,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -27,16 +30,18 @@ jobs:
       - run: npm run build
         env:
           PATH_PREFIX: /Brad-Portfolio/
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
+        if: github.event_name != 'pull_request'
         with:
           path: _site
 
   deploy:
     needs: build
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

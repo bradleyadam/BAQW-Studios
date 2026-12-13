@@ -12,5 +12,10 @@
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
     "@11ty/eleventy-img": "^6.0.4"
+  },
+  "overrides": {
+    "nunjucks": {
+      "chokidar": "^4.0.3"
+    }
   }
 }
