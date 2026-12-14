@@ -42,8 +42,9 @@
       }
     ],
     "art": {
-      "src": "/assets/img/games/reclamation-idle/title-screen.png",
-      "alt": "The Reclamation IDLE version 1.0 title screen: the game's name beside a lone bunker on a grid of dead soil, with Begin and Settings buttons."
+      "src": "/assets/img/games/reclamation-idle/logo.png",
+      "alt": "The Reclamation IDLE logo: nine green squares in a cross-shaped cluster on a black background, the centre square hollow.",
+      "background": "#0b0b0a"
     },
     "screenshots": [
       {
@@ -75,10 +76,16 @@
         "src": "/assets/img/games/reclamation-idle/gameplay-drowned-coast.png",
         "alt": "Sector 05, Drowned Coast: dead ground with patches of sand and a band of water along the right-hand edge.",
         "caption": "Sector 05, Drowned Coast, with water at the edge of the map."
+      },
+      {
+        "src": "/assets/img/games/reclamation-idle/title-screen.png",
+        "alt": "The Reclamation IDLE version 1.0 title screen: the game's name beside a lone bunker on a grid of dead soil, with Begin and Settings buttons.",
+        "caption": "The version 1.0 title screen."
       }
     ],
     "notes": [
-      "Menu music by OB-LIX."
+      "Menu music by OB-LIX.",
+      "Cover art was made with assistance from AI tools. All in-game content is original."
     ],
     "socialImage": "/assets/social/reclamation-idle.png",
     "highlights": [
@@ -129,7 +136,8 @@
     ],
     "art": {
       "src": "/assets/img/games/alien-defence/title-screen.png",
-      "alt": "The Alien Defence title screen: the game's name above Start Game, How to play and Credits buttons, over a map of the Earth at night."
+      "alt": "The Alien Defence title screen: the game's name above Start Game, How to play and Credits buttons, over a map of the Earth at night.",
+      "background": "#05080e"
     },
     "screenshots": [
       {

@@ -67,7 +67,7 @@ line and update `url` in `src/_data/site.json`.
 
 ## Asset sources
 
-- Reclamation IDLE title screen and gameplay screenshots: captured from the
-  public version 1.0 web build on itch.io.
+- Reclamation IDLE logo: the game's cover image on itch.io. Title screen and
+  gameplay screenshots: captured from the public version 1.0 web build.
 - Alien Defence title screen and gameplay screenshots: captured from the
   original 2018 build.

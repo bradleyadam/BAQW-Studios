@@ -29,10 +29,11 @@
 </dl>
 {%- endmacro %}
 
-{# One game in the catalogue. The whole title art is shown, never cropped. #}
+{# One game in the catalogue. The art sits whole inside a 16:9 box, never cropped;
+   `art.background` fills the space around art of a different shape. #}
 {% macro gameCard(game, headingLevel=3) -%}
 <article class="game-card">
-  <a class="game-card__media" href="/games/{{ game.slug }}/" tabindex="-1" aria-hidden="true">
+  <a class="game-card__media" href="/games/{{ game.slug }}/" tabindex="-1" aria-hidden="true"{% if game.art.background %} style="background-color: {{ game.art.background }}"{% endif %}>
     <img src="{{ game.art.src }}" alt="" sizes="(min-width: 52rem) 40rem, 100vw">
   </a>
   <div class="game-card__body">

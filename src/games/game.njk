@@ -52,7 +52,7 @@ eleventyComputed:
             {%- endfor %}
           </div>
         </div>
-        <div class="game__art">
+        <div class="game__art"{% if game.art.background %} style="background-color: {{ game.art.background }}"{% endif %}>
           <img src="{{ game.art.src }}" alt="{{ game.art.alt }}" sizes="(min-width: 60rem) 36rem, 100vw" loading="eager" fetchpriority="high">
         </div>
       </div>
