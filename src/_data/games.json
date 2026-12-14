@@ -93,6 +93,18 @@
       "Eight sectors, each with its own ground and hazards.",
       "A fleet of bots for each kind of terrain.",
       "Progress carries on while you are away."
+    ],
+    "portraitScreenshots": [
+      {
+        "src": "/assets/img/games/reclamation-idle/portrait-shop.png",
+        "alt": "Reclamation IDLE in its portrait layout: the map at the top with a patch of restored ground, Reclaim and Gather buttons beneath it, and a bottom panel with Shop, Fleets and Log tabs open on the shop.",
+        "caption": "The portrait layout, with the shop open in the bottom panel."
+      },
+      {
+        "src": "/assets/img/games/reclamation-idle/portrait-map.png",
+        "alt": "The same portrait layout with the bottom panel collapsed, giving the map most of the screen. A large diamond of thriving green tiles surrounds the bunker.",
+        "caption": "The panel collapsed to give the map more room."
+      }
     ]
   },
   {
