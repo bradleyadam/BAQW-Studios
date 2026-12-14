@@ -313,6 +313,9 @@ main:focus { outline: none; }
 .shots { display: grid; gap: 1.5rem; }
 .shots img { width: 100%; border: 1px solid var(--line-strong); background: #05080e; }
 .shots figure { margin: 0; }
+.shots__hint { margin: -0.5rem 0 1.25rem; font-size: 0.92rem; color: var(--muted); }
+.shots__link { display: block; cursor: zoom-in; }
+.shots__link:hover img, .shots__link:focus-visible img { border-color: var(--cyan); }
 .shots figcaption { margin-top: 0.6rem; font-size: 0.92rem; color: var(--muted); }
 /* Portrait (phone) screenshots keep their own shape in narrow columns. */
 .shots__sub { margin: 2.5rem 0 1rem; }

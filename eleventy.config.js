@@ -25,6 +25,8 @@ export default function (eleventyConfig) {
   // Locally hosted video (and poster images) for the in-development showcase.
   // Files are copied as they are; the folder only needs to exist when used.
   eleventyConfig.addPassthroughCopy({ "src/assets/video": "assets/video" });
+  // Original game images, so a screenshot can be opened at full size.
+  eleventyConfig.addPassthroughCopy({ "src/assets/img/games": "assets/img/games" });
   eleventyConfig.addPassthroughCopy({ "src/assets/favicon": "/" });
   eleventyConfig.addWatchTarget("src/assets/css/");
 
