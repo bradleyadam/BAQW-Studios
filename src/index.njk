@@ -22,7 +22,7 @@ eleventyComputed:
       <p class="lede">BAQW Studios is one developer, Brad, making games from the UK around a day job. Nothing here is pay-to-win, and nothing is built to keep you spending. The systems are the point.</p>
       <div class="actions">
         {%- if featured %}
-        {{ button("Play " + featured.title, "/games/" + featured.slug + "/") }}
+        {{ button("Play " + featured.title, featured.links[0].url, "primary", true) }}
         {%- endif %}
         {{ button("All games", "/games/", "ghost") }}
       </div>
@@ -35,7 +35,8 @@ eleventyComputed:
 
 {#- The featured showcase leads with gameplay; the catalogue below uses each game's title art. -#}
 {%- if featured %}
-{%- set showcase = featured.screenshots | first %}
+{#- The showcase image is the screenshot flagged "showcase", or the first one. -#}
+{%- set showcase = (featured.screenshots | selectattr("showcase") | first) or (featured.screenshots | first) %}
 <section class="section section--band feature" aria-labelledby="featured-title">
   <div class="wrap">
     <div class="feature__head">
@@ -91,7 +92,7 @@ eleventyComputed:
       {{ sectionHead("The studio", "Who makes the games", "studio-title") }}
     </div>
     <div class="prose">
-      <p>Brad's interest is in gameplay systems: how they fit together, and what keeps a game worth coming back to. Reclamation IDLE is what he is working on now. Alien Defence is an early release from 2018.</p>
+      <p>Brad's interest is in gameplay systems: how they fit together, and what keeps a game worth coming back to.</p>
       <p><a class="text-link" href="/about/">About the studio and its developer</a></p>
     </div>
   </div>

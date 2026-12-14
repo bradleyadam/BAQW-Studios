@@ -319,8 +319,6 @@ main:focus { outline: none; }
 .shots.shots--portrait { grid-template-columns: repeat(2, minmax(0, 18rem)); }
 @media (min-width: 46rem) {
   .shots { grid-template-columns: 1fr 1fr; }
-  /* With an odd number of screenshots the first one takes the full row. */
-  .shots:not(.shots--portrait) li:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
 }
 .play { display: grid; gap: 1.5rem 3rem; align-items: center; }
 .play h2 { margin-bottom: 0.4rem; }
