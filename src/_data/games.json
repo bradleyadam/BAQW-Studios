@@ -28,7 +28,7 @@
       "Reclaim the world tile by tile, outward from your bunker.",
       "Eight sectors, each with its own ground and, from Sector 03 on, its own hazard and a way to counter it.",
       "A fleet of bots for each terrain: soil, water, ash, sand, decon and purge.",
-      "Progress continues for up to six hours while you are away.",
+      "Offline progress: RP and Parts build up for up to six hours while you are away, and ground keeps reclaiming for the first hour.",
       "Restores and a legacy tree, with ground you have reached before remembered on later runs.",
       "A full ending. A complete game takes roughly 9 to 13 hours on screen.",
       "Android version with its own portrait layout, and save transfer between PC and phone.",
@@ -48,14 +48,15 @@
     },
     "screenshots": [
       {
-        "src": "/assets/img/games/reclamation-idle/gameplay-living-region.png",
-        "alt": "A diamond of restored green tiles spreading out from the bunker, with the milestone \"A Living Region: 150 tiles thriving\" on screen. Panels show the current directive, the soil fleet, the shop and the Reclaim and Gather buttons.",
-        "caption": "Hollowmere, the first sector, with 150 tiles thriving."
-      },
-      {
         "src": "/assets/img/games/reclamation-idle/gameplay-first-ground.png",
         "alt": "The first ring of reclaimed soil around the bunker, with eleven soil bots at work and the shop open on the Bots tab.",
         "caption": "The first ground reclaimed around the bunker."
+      },
+      {
+        "src": "/assets/img/games/reclamation-idle/gameplay-living-region.png",
+        "alt": "A diamond of restored green tiles spreading out from the bunker, with the milestone \"A Living Region: 150 tiles thriving\" on screen. Panels show the current directive, the soil fleet, the shop and the Reclaim and Gather buttons.",
+        "caption": "Hollowmere, the first sector, with 150 tiles thriving.",
+        "showcase": true
       },
       {
         "src": "/assets/img/games/reclamation-idle/gameplay-spreading.png",
@@ -90,9 +91,21 @@
     "socialImage": "/assets/social/reclamation-idle.png",
     "highlights": [
       "Reclaim a dead world tile by tile, outward from your bunker.",
-      "Eight sectors, each with its own ground and hazards.",
+      "Eight sectors, each with its own ground, and hazards from Sector 03 on.",
       "A fleet of bots for each kind of terrain.",
-      "Progress carries on while you are away."
+      "Resources keep building for up to six hours while you are away."
+    ],
+    "portraitScreenshots": [
+      {
+        "src": "/assets/img/games/reclamation-idle/portrait-shop.png",
+        "alt": "Reclamation IDLE in its portrait layout: the map at the top with a patch of restored ground, Reclaim and Gather buttons beneath it, and a bottom panel with Shop, Fleets and Log tabs open on the shop.",
+        "caption": "The portrait layout, with the shop open in the bottom panel."
+      },
+      {
+        "src": "/assets/img/games/reclamation-idle/portrait-map.png",
+        "alt": "The same portrait layout with the bottom panel collapsed, giving the map most of the screen. A large diamond of thriving green tiles surrounds the bunker.",
+        "caption": "The panel collapsed to give the map more room."
+      }
     ]
   },
   {

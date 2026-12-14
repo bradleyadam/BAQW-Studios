@@ -37,8 +37,9 @@ Set `"published": false` to keep an entry private: it gets no page, no
 catalogue entry and no sitemap entry until it is set to `true`.
 
 Each game has `art` (title or cover art, shown whole on its card and page),
-`screenshots` (gameplay; the first one is the featured game's showcase image on
-the homepage) and, for the featured game, `highlights` (the short list beside
+`screenshots` (gameplay; the one marked `"showcase": true`, or else the first, is
+the featured game's showcase image on the homepage), optional `portraitScreenshots` (phone-layout shots, shown in their
+own narrow row) and, for the featured game, `highlights` (the short list beside
 the showcase).
 
 **Show or change the project in development.** Edit
