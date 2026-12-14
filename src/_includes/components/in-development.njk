@@ -20,8 +20,13 @@
     <div class="in-dev__media">
       {%- for item in project.media %}
       {%- if item.type == "video" %}
-      <video controls preload="none" playsinline{% if item.poster %} poster="{{ item.poster }}"{% endif %} aria-label="{{ item.label }}">
-        <source src="{{ item.src }}">
+      {#- Videos are served from src/assets/video/ as they are. `src` is one file or a list of files (e.g. WebM then MP4). -#}
+      {%- set sources = item.src if item.src is string else item.src | join("|") %}
+      <video controls preload="none" playsinline{% if item.poster %} poster="{{ item.poster }}"{% endif %}{% if item.width %} width="{{ item.width }}" height="{{ item.height }}"{% endif %} aria-label="{{ item.label }}">
+        {%- for file in sources.split("|") %}
+        <source src="{{ file }}" type="video/{{ 'webm' if file.endsWith('.webm') else 'mp4' }}">
+        {%- endfor %}
+        <a href="{{ sources.split('|') | last }}">Download the video: {{ item.label }}</a>
       </video>
       {%- else %}
       <img src="{{ item.src }}" alt="{{ item.alt }}" sizes="(min-width: 60rem) 36rem, 100vw">

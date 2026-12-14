@@ -29,20 +29,19 @@
 </dl>
 {%- endmacro %}
 
-{# One game in a catalogue list. #}
+{# One game in the catalogue. The whole title art is shown, never cropped. #}
 {% macro gameCard(game, headingLevel=3) -%}
 <article class="game-card">
   <a class="game-card__media" href="/games/{{ game.slug }}/" tabindex="-1" aria-hidden="true">
-    <img src="{{ game.art.src }}" alt="" sizes="(min-width: 60rem) 34rem, 100vw">
+    <img src="{{ game.art.src }}" alt="" sizes="(min-width: 52rem) 40rem, 100vw">
   </a>
   <div class="game-card__body">
-    {%- if game.badge %}
-    <p class="tag">{{ game.badge }}</p>
-    {%- endif %}
     <h{{ headingLevel }} class="game-card__title"><a href="/games/{{ game.slug }}/">{{ game.title }}</a></h{{ headingLevel }}>
     <p class="game-card__meta">{{ game.genre }} <span aria-hidden="true">/</span> {{ game.store }} <span aria-hidden="true">/</span> {{ game.year }}</p>
     <p>{{ game.summary }}</p>
-    <p class="game-card__more"><a class="text-link" href="/games/{{ game.slug }}/">View {{ game.title }} {{ arrowIcon() }}</a></p>
+    {%- if game.badge %}
+    <p class="tag">{{ game.badge }}</p>
+    {%- endif %}
   </div>
 </article>
 {%- endmacro %}
