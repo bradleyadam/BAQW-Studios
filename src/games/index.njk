@@ -14,8 +14,8 @@ permalink: /games/
 </section>
 <section class="section section--tight">
   <div class="wrap">
-    <div class="game-list">
-      {%- for game in games | published %}
+    <div class="game-grid">
+      {%- for game in publishedGames %}
       {{ gameCard(game, 2) }}
       {%- endfor %}
     </div>

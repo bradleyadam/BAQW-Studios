@@ -46,8 +46,8 @@ permalink: /about/
     <ol class="timeline">
       <li>
         <p class="timeline__date"><time datetime="2018-10">October 2018</time></p>
-        <h3><a href="/games/alien-defence/">Alien Defence</a></h3>
-        <p>An arcade space shooter released on Kongregate. An early game in the developer's history, and still playable.</p>
+        <h3>{% if publishedGames | hasGame("alien-defence") %}<a href="/games/alien-defence/">Alien Defence</a>{% else %}Alien Defence{% endif %}</h3>
+        <p>An arcade space shooter released on Kongregate. An early game in the developer's history.</p>
       </li>
       <li>
         <p class="timeline__date"><time datetime="2026-05">May 2026</time></p>
@@ -61,7 +61,7 @@ permalink: /about/
       </li>
       <li>
         <p class="timeline__date"><time datetime="2026-10">October 2026</time></p>
-        <h3><a href="/games/reclamation-idle/">Reclamation IDLE 1.0</a></h3>
+        <h3>{% if publishedGames | hasGame("reclamation-idle") %}<a href="/games/reclamation-idle/">Reclamation IDLE 1.0</a>{% else %}Reclamation IDLE 1.0{% endif %}</h3>
         <p>Version 1.0, reworked using feedback from alpha players, with an Android version alongside browser and Windows.</p>
       </li>
     </ol>

@@ -15,7 +15,8 @@ npm run build    # writes the finished site to _site/
 
 | What | Where |
 |---|---|
-| Published games (the catalogue) | `src/_data/games.json` |
+| All game entries | `src/_data/games.json` |
+| The public catalogue (published entries only) | `src/_data/publishedGames.js` |
 | "Currently in Development" showcase | `src/_data/inDevelopment.js` |
 | Studio name, navigation, contact details | `src/_data/site.json` |
 | Development principles | `src/_data/principles.json` |
@@ -32,12 +33,19 @@ npm run build    # writes the finished site to _site/
 shape of an existing one, and put its images in `src/assets/img/games/<slug>/`.
 The catalogue, the game's own page and the sitemap are generated from that
 entry. Set `"featured": true` on exactly one game to feature it on the homepage.
-Set `"published": false` to keep an entry out of the catalogue lists.
+Set `"published": false` to keep an entry private: it gets no page, no
+catalogue entry and no sitemap entry until it is set to `true`.
+
+Each game has `art` (title or cover art, shown whole on its card and page),
+`screenshots` (gameplay; the first one is the featured game's showcase image on
+the homepage) and, for the featured game, `highlights` (the short list beside
+the showcase).
 
 **Show or change the project in development.** Edit
 `src/_data/inDevelopment.js`. The file explains its fields. It holds one
 project at a time, and `visible: false` removes the section from the site.
-Nothing appears there unless it is written into that file.
+Nothing appears there unless it is written into that file. Videos and their
+poster images go in `src/assets/video/` and are copied to the site unchanged.
 
 **Change contact details.** Edit `contact` in `src/_data/site.json`. Each
 entry in `links` adds a row on the Contact page and the homepage.
@@ -59,6 +67,7 @@ line and update `url` in `src/_data/site.json`.
 
 ## Asset sources
 
-- Reclamation IDLE cover and screenshots: the game's itch.io page.
+- Reclamation IDLE logo: the game's cover image on itch.io. Title screen and
+  gameplay screenshots: captured from the public version 1.0 web build.
 - Alien Defence title screen and gameplay screenshots: captured from the
   original 2018 build.

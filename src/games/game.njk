@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 pagination:
-  data: games
+  data: publishedGames
   size: 1
   alias: game
   addAllPagesToCollections: true
@@ -52,12 +52,30 @@ eleventyComputed:
             {%- endfor %}
           </div>
         </div>
-        <div class="game__art frame">
+        <div class="game__art"{% if game.art.background %} style="background-color: {{ game.art.background }}"{% endif %}>
           <img src="{{ game.art.src }}" alt="{{ game.art.alt }}" sizes="(min-width: 60rem) 36rem, 100vw" loading="eager" fetchpriority="high">
         </div>
       </div>
     </div>
   </header>
+
+  {%- if game.screenshots.length %}
+  <section class="section section--band section--tight" aria-labelledby="screenshots">
+    <div class="wrap">
+      <h2 id="screenshots">Gameplay</h2>
+      <ul class="shots">
+        {%- for shot in game.screenshots %}
+        <li>
+          <figure>
+            <img src="{{ shot.src }}" alt="{{ shot.alt }}" sizes="(min-width: 46rem) 40rem, 100vw">
+            <figcaption>{{ shot.caption }}</figcaption>
+          </figure>
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </section>
+  {%- endif %}
 
   <section class="section section--tight" aria-labelledby="about-game">
     <div class="wrap split split--wide">
@@ -78,29 +96,11 @@ eleventyComputed:
     </div>
   </section>
 
-  {%- if game.screenshots.length %}
-  <section class="section section--band section--tight" aria-labelledby="screenshots">
-    <div class="wrap">
-      <h2 id="screenshots">Screenshots</h2>
-      <ul class="shots">
-        {%- for shot in game.screenshots %}
-        <li>
-          <figure>
-            <img src="{{ shot.src }}" alt="{{ shot.alt }}" sizes="(min-width: 60rem) 36rem, 100vw">
-            <figcaption>{{ shot.caption }}</figcaption>
-          </figure>
-        </li>
-        {%- endfor %}
-      </ul>
-    </div>
-  </section>
-  {%- endif %}
 
-  <section class="section section--tight" aria-labelledby="play">
+  <section class="section section--band section--tight" aria-labelledby="play">
     <div class="wrap play">
       <div>
         <h2 id="play">Play {{ game.title }}</h2>
-        <p class="muted">Available on {{ game.store }} for {{ game.platforms | join(", ") }}.</p>
       </div>
       <div class="actions">
         {%- for link in game.links %}

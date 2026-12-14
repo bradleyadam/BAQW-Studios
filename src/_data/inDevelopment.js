@@ -17,8 +17,18 @@
 //   media        Optional list of screenshots or one video:
 //                  { type: "image", src: "/assets/img/in-development/shot.png", alt: "..." }
 //                  { type: "video", src: "/assets/video/clip.mp4",
-//                    poster: "/assets/img/in-development/poster.png", label: "..." }
+//                    poster: "/assets/video/clip-poster.jpg", label: "...",
+//                    width: 1280, height: 720 }
 //                Put image files in src/assets/img/in-development/.
+//                Put video files and their poster image in src/assets/video/
+//                (create the folder). They are copied to the site unchanged,
+//                so export them at the size and quality you want served:
+//                MP4 (H.264) or WebM, ideally under a few megabytes. `src`
+//                can be a list, e.g. ["/assets/video/clip.webm",
+//                "/assets/video/clip.mp4"], and the browser picks the first
+//                it can play. `label` describes the video for screen readers.
+//                `width` and `height` are the video's pixel size; they stop
+//                the page jumping while it loads.
 //   latestUpdate Optional: { date: "2026-12-01", text: "What changed." }
 //
 // Do not add release dates or features that are not confirmed.

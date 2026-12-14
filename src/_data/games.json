@@ -12,7 +12,11 @@
       "The game runs in the browser, on Windows and on Android, where it has its own portrait layout. A save can be moved between PC and phone with a code or a file."
     ],
     "genre": "Idle / Incremental",
-    "platforms": ["Browser", "Windows", "Android"],
+    "platforms": [
+      "Browser",
+      "Windows",
+      "Android"
+    ],
     "store": "itch.io",
     "year": "2026",
     "release": {
@@ -32,56 +36,88 @@
       "Autosave, save slots and backups, three game speeds and eight themes."
     ],
     "links": [
-      { "label": "Play on itch.io", "url": "https://bradleyadam.itch.io/reclamation-idle" }
+      {
+        "label": "Play on itch.io",
+        "url": "https://bradleyadam.itch.io/reclamation-idle"
+      }
     ],
     "art": {
-      "src": "/assets/img/games/reclamation-idle/cover.png",
-      "alt": "Reclamation IDLE cover: a cluster of restored green tiles around a bunker tile, with a few amber tiles at the edge, on a dark background."
+      "src": "/assets/img/games/reclamation-idle/logo.png",
+      "alt": "The Reclamation IDLE logo: nine green squares in a cross-shaped cluster on a black background, the centre square hollow.",
+      "background": "#0b0b0a"
     },
     "screenshots": [
       {
-        "src": "/assets/img/games/reclamation-idle/main-menu.png",
-        "alt": "The Reclamation IDLE main menu with Continue, New Game and Settings buttons on a dark grid.",
-        "caption": "Main menu."
+        "src": "/assets/img/games/reclamation-idle/gameplay-living-region.png",
+        "alt": "A diamond of restored green tiles spreading out from the bunker, with the milestone \"A Living Region: 150 tiles thriving\" on screen. Panels show the current directive, the soil fleet, the shop and the Reclaim and Gather buttons.",
+        "caption": "Hollowmere, the first sector, with 150 tiles thriving."
       },
       {
-        "src": "/assets/img/games/reclamation-idle/map-early.png",
-        "alt": "A small diamond of amber tiles surrounding the bunker tile.",
-        "caption": "Early ground around the bunker."
+        "src": "/assets/img/games/reclamation-idle/gameplay-first-ground.png",
+        "alt": "The first ring of reclaimed soil around the bunker, with eleven soil bots at work and the shop open on the Bots tab.",
+        "caption": "The first ground reclaimed around the bunker."
       },
       {
-        "src": "/assets/img/games/reclamation-idle/map-restored.png",
-        "alt": "A larger diamond of green restored tiles around the bunker, with a few amber tiles at its edge.",
-        "caption": "Restored tiles spreading outward."
+        "src": "/assets/img/games/reclamation-idle/gameplay-spreading.png",
+        "alt": "Green thriving tiles at the centre with lighter revived tiles around them and bots working at the edge.",
+        "caption": "Revived ground turning to thriving land from the centre out."
+      },
+      {
+        "src": "/assets/img/games/reclamation-idle/gameplay-restored.png",
+        "alt": "Most of the visible map restored to green, with 434 tiles thriving and a restore point available.",
+        "caption": "Later in the same sector, with a restore point ready."
+      },
+      {
+        "src": "/assets/img/games/reclamation-idle/gameplay-the-scar.png",
+        "alt": "Sector 04, The Scar: rings of amber and dark irradiated ground around a black impact site, with six fleets listed: soil, water, ash, sand, irradiated and mutated.",
+        "caption": "Sector 04, The Scar: the impact site and its radiation bands."
+      },
+      {
+        "src": "/assets/img/games/reclamation-idle/gameplay-drowned-coast.png",
+        "alt": "Sector 05, Drowned Coast: dead ground with patches of sand and a band of water along the right-hand edge.",
+        "caption": "Sector 05, Drowned Coast, with water at the edge of the map."
+      },
+      {
+        "src": "/assets/img/games/reclamation-idle/title-screen.png",
+        "alt": "The Reclamation IDLE version 1.0 title screen: the game's name beside a lone bunker on a grid of dead soil, with Begin and Settings buttons.",
+        "caption": "The version 1.0 title screen."
       }
     ],
     "notes": [
-      "Menu music by OB-LIX Original Music.",
+      "Menu music by OB-LIX.",
       "Cover art was made with assistance from AI tools. All in-game content is original."
     ],
-    "socialImage": "/assets/social/reclamation-idle.png"
+    "socialImage": "/assets/social/reclamation-idle.png",
+    "highlights": [
+      "Reclaim a dead world tile by tile, outward from your bunker.",
+      "Eight sectors, each with its own ground and hazards.",
+      "A fleet of bots for each kind of terrain.",
+      "Progress carries on while you are away."
+    ]
   },
   {
     "slug": "alien-defence",
     "published": true,
     "featured": false,
     "title": "Alien Defence",
-    "badge": "Early release · 2018",
-    "tagline": "An arcade space shooter from 2018.",
-    "summary": "An early release from 2018. Fly a ship with thrust-and-rotate controls, break up waves of UFOs with lasers and rockets, and face a boss every five waves.",
+    "badge": "Early release",
+    "tagline": "A take on Asteroids with power-ups, upgrades and bosses.",
+    "summary": "Fly a ship with thrust-and-rotate controls, break up waves of UFOs with lasers and rockets, and face a boss every five waves.",
     "description": [
-      "Alien Defence is an arcade space shooter released on Kongregate in October 2018. It is a take on Asteroids with power-ups and a boss every five waves.",
+      "Alien Defence is an arcade space shooter: a take on Asteroids with power-ups and a boss every five waves.",
       "You rotate, thrust and brake a ship that keeps drifting until you stop it. UFOs split into smaller ones when hit, each wave sends one more than the last, and beating a boss earns a point to spend on upgrades.",
       "It is an early game in the developer's history, and it is still online as it was released."
     ],
     "genre": "Arcade / Space Shooter",
-    "platforms": ["Browser"],
+    "platforms": [
+      "Browser"
+    ],
     "store": "Kongregate",
     "year": "2018",
     "release": {
       "date": "2018-10-23",
       "label": "Released",
-      "note": "Published on Kongregate. The build is labelled Beta Ver 1.8.6 in-game."
+      "note": "The build is labelled Beta Ver 1.8.6 in-game."
     },
     "features": [
       "Thrust, rotate and brake controls, with a ship that wraps around the screen edges.",
@@ -93,22 +129,26 @@
       "Upgrade points earned from bosses, spent on an upgrades screen."
     ],
     "links": [
-      { "label": "Play on Kongregate", "url": "https://www.kongregate.com/games/BradleyQ1/alien-defence" }
+      {
+        "label": "Play on Kongregate",
+        "url": "https://www.kongregate.com/games/BradleyQ1/alien-defence"
+      }
     ],
     "art": {
       "src": "/assets/img/games/alien-defence/title-screen.png",
-      "alt": "The Alien Defence title screen: the game's name above Start Game, How to play and Credits buttons, over a map of the Earth at night."
+      "alt": "The Alien Defence title screen: the game's name above Start Game, How to play and Credits buttons, over a map of the Earth at night.",
+      "background": "#05080e"
     },
     "screenshots": [
       {
-        "src": "/assets/img/games/alien-defence/gameplay-2.png",
-        "alt": "The player's ship thrusting across a top-down city while two UFOs approach. The HUD shows upgrade points, score, rockets and the wave number.",
-        "caption": "Wave 1, with two UFOs incoming."
+        "src": "/assets/img/games/alien-defence/gameplay-1.png",
+        "alt": "The player's ship over a top-down city, firing a spread of lasers while a UFO approaches from the lower right. The HUD shows upgrade points, score, rockets and the wave number.",
+        "caption": "Lasers out as the first UFO closes in."
       },
       {
-        "src": "/assets/img/games/alien-defence/gameplay-1.png",
-        "alt": "Two UFOs over the city during the first wave, with the score and wave number shown in the HUD.",
-        "caption": "UFOs over the city."
+        "src": "/assets/img/games/alien-defence/gameplay-2.png",
+        "alt": "The ship thrusting across the city with two UFOs incoming.",
+        "caption": "Thrusting clear of two UFOs."
       }
     ],
     "notes": [],
