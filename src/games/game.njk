@@ -73,6 +73,19 @@ eleventyComputed:
         </li>
         {%- endfor %}
       </ul>
+      {%- if game.portraitScreenshots and game.portraitScreenshots.length %}
+      <h3 class="shots__sub" id="portrait">On a phone</h3>
+      <ul class="shots shots--portrait" aria-labelledby="portrait">
+        {%- for shot in game.portraitScreenshots %}
+        <li>
+          <figure>
+            <img src="{{ shot.src }}" alt="{{ shot.alt }}" eleventy:widths="412,824" sizes="(min-width: 46rem) 18rem, 45vw">
+            <figcaption>{{ shot.caption }}</figcaption>
+          </figure>
+        </li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
     </div>
   </section>
   {%- endif %}
