@@ -29,11 +29,34 @@
 //                it can play. `label` describes the video for screen readers.
 //                `width` and `height` are the video's pixel size; they stop
 //                the page jumping while it loads.
+//   progress     Optional: { complete: ["..."], inProgress: ["..."], queued: ["..."] }
+//                Three short lists of what is finished, being worked on and
+//                still to come. Leave a list out, or empty, to hide it.
 //   latestUpdate Optional: { date: "2026-12-01", text: "What changed." }
 //
 // Do not add release dates or features that are not confirmed.
 
 export default {
-  visible: false,
-  project: null,
+  visible: true,
+  project: {
+    title: "Alien Defence Remake",
+    stage: "Rebuilding the original",
+    description:
+      "A rebuild of the 2018 original from the ground up for modern browsers. The first goal is to recreate the game as it was: a ship you rotate and thrust, UFOs that split when shot, and a boss every five waves.",
+    progress: {
+      complete: [
+        "Ship movement and handling",
+        "Shooting and overheating",
+        "UFOs, collisions and splitting",
+        "Health, damage and death",
+        "Wave progression",
+      ],
+      inProgress: ["Power-ups: rockets, shield and double shot (built, in review)"],
+      queued: ["Bosses", "Upgrades", "Menus and saved scores", "Visual and audio polish"],
+    },
+    latestUpdate: {
+      date: "2026-12-13",
+      text: "The three original power-ups are built and in review.",
+    },
+  },
 };
