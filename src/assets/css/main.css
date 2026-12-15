@@ -261,6 +261,14 @@ main:focus { outline: none; }
 .in-dev__update h3 { font-size: 1rem; margin-bottom: 0.4rem; }
 .in-dev__update h3 span { color: var(--muted); font-weight: 500; }
 .in-dev__note { margin-top: 1.5rem; font-size: 0.9rem; color: var(--muted); }
+.in-dev__progress { display: grid; gap: 1.75rem; }
+.in-dev__group h3 { font-size: 0.85rem; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 0.7rem; color: var(--muted); }
+.in-dev__group ul { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.in-dev__group li { padding: 0.55rem 0 0.55rem 1rem; border-bottom: 1px solid var(--line); border-left: 2px solid var(--line-strong); color: var(--muted); }
+.in-dev__group--complete h3 { color: var(--cyan); }
+.in-dev__group--complete li { border-left-color: var(--cyan); color: var(--text); }
+.in-dev__group--active h3 { color: var(--violet-text); }
+.in-dev__group--active li { border-left-color: var(--violet-text); color: var(--text); }
 .in-dev__media { display: grid; gap: 1rem; }
 .in-dev__media img, .in-dev__media video { width: 100%; border: 1px solid var(--line-strong); }
 @media (min-width: 52rem) { .in-dev__inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }

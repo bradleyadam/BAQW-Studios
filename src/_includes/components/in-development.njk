@@ -16,6 +16,26 @@
       {%- endif %}
       <p class="in-dev__note">This project is not released. Details may change before it is.</p>
     </div>
+    {%- if project.progress %}
+    <div class="in-dev__progress">
+      {%- for group in [
+        { key: "complete", label: "Complete", items: project.progress.complete },
+        { key: "active", label: "In progress", items: project.progress.inProgress },
+        { key: "queued", label: "Queued", items: project.progress.queued }
+      ] %}
+      {%- if group.items and group.items.length %}
+      <div class="in-dev__group in-dev__group--{{ group.key }}">
+        <h3>{{ group.label }}</h3>
+        <ul role="list">
+          {%- for item in group.items %}
+          <li>{{ item }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- endif %}
+      {%- endfor %}
+    </div>
+    {%- endif %}
     {%- if project.media and project.media.length %}
     <div class="in-dev__media">
       {%- for item in project.media %}
