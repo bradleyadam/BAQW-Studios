@@ -2,7 +2,7 @@ import { HtmlBasePlugin } from "@11ty/eleventy";
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
 
 // When the site is served from a sub-folder (GitHub Pages project sites are),
-// set PATH_PREFIX, e.g. PATH_PREFIX=/Brad-Portfolio/. Every internal link and
+// set PATH_PREFIX, e.g. PATH_PREFIX=/BAQW-Studios/. Every internal link and
 // asset URL in the built HTML is rewritten to match.
 const pathPrefix = process.env.PATH_PREFIX || "/";
 

@@ -62,9 +62,10 @@ on every push to `main`. For this to work, the repository's Pages setting
 (Settings > Pages > Build and deployment > Source) must be set to
 **GitHub Actions**.
 
-The site is served from `/Brad-Portfolio/`, so the workflow sets
-`PATH_PREFIX=/Brad-Portfolio/`. If the site moves to its own domain, remove that
-line and update `url` in `src/_data/site.json`.
+The site is served from `/BAQW-Studios/`. The workflow takes that path from the
+repository's name (`PATH_PREFIX`), so renaming the repository does not break
+links. After a rename, update `url` in `src/_data/site.json` to match. If the
+site moves to its own domain, remove the `PATH_PREFIX` line and update `url`.
 
 ## Asset sources
 
