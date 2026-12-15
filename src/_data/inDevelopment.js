@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+
 // "Currently in Development" showcase on the homepage.
 //
 // This file is the only thing that controls the section. Nothing is read from
@@ -36,6 +38,12 @@
 //
 // Do not add release dates or features that are not confirmed.
 
+// The progress lists and the latest update come from remakeStatus.json, next
+// to this file. That file is written by an automation in the remake's own
+// repository whenever its docs/site-status.json changes, so do not edit it
+// here: the next update would overwrite the change.
+const status = JSON.parse(readFileSync(new URL("./remakeStatus.json", import.meta.url), "utf8"));
+
 export default {
   visible: true,
   project: {
@@ -44,19 +52,10 @@ export default {
     description:
       "A rebuild of the 2018 original from the ground up for modern browsers. The first goal is to recreate the game as it was: a ship you rotate and thrust, UFOs that split when shot, and a boss every five waves.",
     progress: {
-      complete: [
-        "Ship movement and handling",
-        "Shooting and overheating",
-        "UFOs, collisions and splitting",
-        "Health, damage and death",
-        "Wave progression",
-      ],
-      inProgress: ["Power-ups: rockets, shield and double shot (built, in review)"],
-      queued: ["Bosses", "Upgrades", "Menus and saved scores", "Visual and audio polish"],
+      complete: status.complete,
+      inProgress: status.inProgress,
+      queued: status.queued,
     },
-    latestUpdate: {
-      date: "2026-12-13",
-      text: "The three original power-ups are built and in review.",
-    },
+    latestUpdate: { date: status.updated, text: status.latestUpdate },
   },
 };

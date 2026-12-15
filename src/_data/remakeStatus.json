@@ -1,0 +1,20 @@
+{
+  "updated": "2026-12-13",
+  "latestUpdate": "The three original power-ups are built and in review.",
+  "complete": [
+    "Ship movement and handling",
+    "Shooting and overheating",
+    "UFOs, collisions and splitting",
+    "Health, damage and death",
+    "Wave progression"
+  ],
+  "inProgress": [
+    "Power-ups: rockets, shield and double shot (built, in review)"
+  ],
+  "queued": [
+    "Bosses",
+    "Upgrades",
+    "Menus and saved scores",
+    "Visual and audio polish"
+  ]
+}
