@@ -314,9 +314,27 @@ main:focus { outline: none; }
 .shots img { width: 100%; border: 1px solid var(--line-strong); background: #05080e; }
 .shots figure { margin: 0; }
 .shots__hint { margin: -0.5rem 0 1.25rem; font-size: 0.92rem; color: var(--muted); }
-.shots__link { display: block; cursor: zoom-in; }
+.shots__link { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.shots__link img { display: block; }
 .shots__link:hover img, .shots__link:focus-visible img { border-color: var(--cyan); }
 .shots figcaption { margin-top: 0.6rem; font-size: 0.92rem; color: var(--muted); }
+/* Enlarged screenshot: a native popover, so it opens and closes without any
+   script. Close button, Escape, or selecting outside it all dismiss it. The
+   image is as tall as the screen allows; a wide one scrolls sideways on a
+   narrow screen so the small interface text stays readable. */
+.lightbox { max-width: 100vw; max-height: 100dvh; padding: 0; overflow: auto; border: 1px solid var(--line-strong); background: var(--bg); color: var(--text); }
+.lightbox::backdrop { background: rgb(4 7 12 / 0.9); }
+.lightbox__bar { position: sticky; top: 0; left: 0; display: flex; justify-content: flex-end; background: var(--bg-raised); border-bottom: 1px solid var(--line-strong); }
+.lightbox__close { padding: 0.6rem 1.1rem; border: 0; background: none; color: var(--text); font: 600 0.95rem var(--font-display); letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; }
+.lightbox__close:hover { color: var(--cyan); }
+.lightbox__close:focus-visible { outline-offset: -3px; }
+.shots .lightbox img { display: block; width: auto; height: calc(100dvh - 3.25rem); max-width: none; max-height: 64rem; border: 0; }
+/* Browsers without popover support: keep the enlarged copies out of the page. */
+@supports not selector(:popover-open) {
+  .lightbox, .shots__hint { display: none; }
+  .shots__link { cursor: default; }
+}
+
 /* Portrait (phone) screenshots keep their own shape in narrow columns. */
 .shots__sub { margin: 2.5rem 0 1rem; }
 .shots.shots--portrait { grid-template-columns: repeat(2, minmax(0, 18rem)); }

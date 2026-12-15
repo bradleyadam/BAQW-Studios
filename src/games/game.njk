@@ -63,14 +63,18 @@ eleventyComputed:
   <section class="section section--band section--tight" aria-labelledby="screenshots">
     <div class="wrap">
       <h2 id="screenshots">Gameplay</h2>
-      <p class="shots__hint">Select a screenshot to open it at full size.</p>
+      <p class="shots__hint">Select a screenshot to enlarge it.</p>
       <ul class="shots">
         {%- for shot in game.screenshots %}
         <li>
           <figure>
-            <a class="shots__link" href="{{ shot.src }}"><img src="{{ shot.src }}" alt="{{ shot.alt }}" sizes="(min-width: 46rem) 40rem, 100vw"></a>
+            <button class="shots__link" type="button" popovertarget="shot-{{ loop.index }}" aria-label="Enlarge screenshot: {{ shot.alt }}"><img src="{{ shot.src }}" alt="" sizes="(min-width: 46rem) 40rem, 100vw"></button>
             <figcaption>{{ shot.caption }}</figcaption>
           </figure>
+          <div class="lightbox" id="shot-{{ loop.index }}" popover>
+            <div class="lightbox__bar"><button class="lightbox__close" type="button" popovertarget="shot-{{ loop.index }}" popovertargetaction="hide">Close</button></div>
+            <img src="{{ shot.src }}" alt="{{ shot.alt }}" eleventy:widths="1600" sizes="100vw">
+          </div>
         </li>
         {%- endfor %}
       </ul>
@@ -80,9 +84,13 @@ eleventyComputed:
         {%- for shot in game.portraitScreenshots %}
         <li>
           <figure>
-            <a class="shots__link" href="{{ shot.src }}"><img src="{{ shot.src }}" alt="{{ shot.alt }}" eleventy:widths="412,824" sizes="(min-width: 46rem) 18rem, 45vw"></a>
+            <button class="shots__link" type="button" popovertarget="phone-shot-{{ loop.index }}" aria-label="Enlarge screenshot: {{ shot.alt }}"><img src="{{ shot.src }}" alt="" eleventy:widths="412,824" sizes="(min-width: 46rem) 18rem, 45vw"></button>
             <figcaption>{{ shot.caption }}</figcaption>
           </figure>
+          <div class="lightbox" id="phone-shot-{{ loop.index }}" popover>
+            <div class="lightbox__bar"><button class="lightbox__close" type="button" popovertarget="phone-shot-{{ loop.index }}" popovertargetaction="hide">Close</button></div>
+            <img src="{{ shot.src }}" alt="{{ shot.alt }}" eleventy:widths="824" sizes="100vw">
+          </div>
         </li>
         {%- endfor %}
       </ul>
