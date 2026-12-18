@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-17",
-  "latestUpdate": "The three original power-ups are complete. Bosses are next.",
+  "updated": "2026-12-18",
+  "latestUpdate": "Bosses are complete. Upgrades are next.",
   "complete": [
     "Ship movement and handling",
     "Shooting and overheating",
     "UFOs, collisions and splitting",
     "Health, damage and death",
     "Wave progression",
-    "Power-ups: rockets, shield and double shot"
+    "Power-ups: rockets, shield and double shot",
+    "Bosses"
   ],
   "inProgress": [
-    "Bosses (in design)"
+    "Upgrades (in design)"
   ],
   "queued": [
-    "Upgrades",
     "Menus and saved scores",
     "Visual and audio polish"
   ]
