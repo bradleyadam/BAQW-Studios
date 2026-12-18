@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-18",
-  "latestUpdate": "Bosses are complete. Upgrades are next.",
+  "latestUpdate": "Upgrades are complete. Menus and saved scores are next.",
   "complete": [
     "Ship movement and handling",
     "Shooting and overheating",
@@ -8,13 +8,13 @@
     "Health, damage and death",
     "Wave progression",
     "Power-ups: rockets, shield and double shot",
-    "Bosses"
+    "Bosses",
+    "Upgrades"
   ],
   "inProgress": [
-    "Upgrades (in design)"
+    "Menus and saved scores (in design)"
   ],
   "queued": [
-    "Menus and saved scores",
     "Visual and audio polish"
   ]
 }
